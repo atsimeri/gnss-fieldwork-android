@@ -1,8 +1,8 @@
 {
- "version": "2.10.17",
- "versionCode": 56,
- "apk": "apk/GNSSFieldwork-2.10.17.apk",
- "size": 16330983,
- "sha256": "443e8fc01214512fd4aca8c2d837da1d5b304e1fc1e35c1efafd27077455ab1e",
- "notes": "• Δέκτες South κ.ά.: σωστή αναγνώριση δορυφόρων GLONASS, Galileo και BeiDou σε όλες τις αριθμήσεις — η διόρθωση κεραίας βάσης δεν τους κάνει πια άκυρους\n• BeiDou C33–C63 και Galileo E33–E36 δεν μπερδεύονται πια με SBAS"
+ "version": "2.10.18",
+ "versionCode": 57,
+ "apk": "apk/GNSSFieldwork-2.10.18.apk",
+ "size": 16331135,
+ "sha256": "fac71360f9c32fd2dce56d172cc2165f5c3d621218cab9e4f64de2caf6952aa7",
+ "notes": "• Δέκτες South: σωστή αναγνώριση δορυφόρων GLONASS, Galileo και BeiDou με την αρίθμηση του South — η διόρθωση κεραίας βάσης δουλεύει με όλα τα συστήματα και ο δέκτης φτάνει σε fixed\n• Σωστή ένδειξη «σε χρήση» στον ουρανό για δέκτες South"
 }
