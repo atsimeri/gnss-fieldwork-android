@@ -1,8 +1,8 @@
 {
- "version": "2.19.11",
- "versionCode": 113,
- "apk": "apk/GNSSFieldwork-2.19.11.apk",
- "size": 16681923,
- "sha256": "85d1042abb1a72e51957ecdd3f7f476c9fde46b75c0ea2ac2aef0dc515c07aa0",
- "notes": "• Ελληνικά / English: Ρυθμίσεις → «Γλώσσα / Language» (αυτόματα με τη γλώσσα του κινητού)\n• Base shift και CORS shift (Αποτύπωση), όπως η LandStar\n• Διορθώσεις: αναγνώριση στηλών σε Shapefile/GeoJSON, ειδοποιήσεις σύνδεσης\n\n• Greek / English: Settings → «Γλώσσα / Language»\n• Base shift and CORS shift (Survey), as in LandStar"
+ "version": "2.19.12",
+ "versionCode": 114,
+ "apk": "apk/GNSSFieldwork-2.19.12.apk",
+ "size": 16684635,
+ "sha256": "cdbf51da6ee3247fdbd450e3714eb2509df50cbad9f22876be7cefe86ec9012b",
+ "notes": "• Διόρθωση: ο έλεγχος false fix δουλεύει πλέον με την πραγματική σειρά δεδομένων του δέκτη\n• Αποτύπωση laser: πλακίδιο στην Αποτύπωση (με δέκτη που έχει laser), αυτόματη αποθήκευση όπως η LandStar (σταθερή κουκκίδα 2 s / ±2 cm)\n• Τα σημεία laser κρατούν λύση, δορυφόρους, ηλικία διορθώσεων\n\n• Fix: false fix check now works with the receiver's real data order\n• Laser survey tile and auto store (as in LandStar)"
 }
