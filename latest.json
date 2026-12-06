@@ -1,8 +1,8 @@
 {
- "version": "2.19.10",
- "versionCode": 112,
- "apk": "apk/GNSSFieldwork-2.19.10.apk",
- "size": 16613923,
- "sha256": "4aaa7886efd1223eab5137a0f77bdcc4cfde66b2d517cb46220106f8f7976926",
- "notes": "• Μενού σε λογικές ομάδες: π.χ. στο Όργανο πρώτα Rover · Base · Στατική, μετά σύνδεση, κεραία/IMU, ρυθμίσεις\n• Νέο (προαιρετικό, Όργανο): Έλεγχος false fix — προειδοποίηση όταν η θέση πηδάει ενώ η μύτη είναι ακίνητη, και με IMU ενώ κουνάτε τον δέκτη\n• Κοινοποίηση διάγνωσης false fix από τις Ρυθμίσεις"
+ "version": "2.19.11",
+ "versionCode": 113,
+ "apk": "apk/GNSSFieldwork-2.19.11.apk",
+ "size": 16681923,
+ "sha256": "85d1042abb1a72e51957ecdd3f7f476c9fde46b75c0ea2ac2aef0dc515c07aa0",
+ "notes": "• Ελληνικά / English: Ρυθμίσεις → «Γλώσσα / Language» (αυτόματα με τη γλώσσα του κινητού)\n• Base shift και CORS shift (Αποτύπωση), όπως η LandStar\n• Διορθώσεις: αναγνώριση στηλών σε Shapefile/GeoJSON, ειδοποιήσεις σύνδεσης\n\n• Greek / English: Settings → «Γλώσσα / Language»\n• Base shift and CORS shift (Survey), as in LandStar"
 }
