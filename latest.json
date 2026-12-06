@@ -1,8 +1,8 @@
 {
- "version": "2.19.12",
- "versionCode": 114,
- "apk": "apk/GNSSFieldwork-2.19.12.apk",
- "size": 16684635,
- "sha256": "cdbf51da6ee3247fdbd450e3714eb2509df50cbad9f22876be7cefe86ec9012b",
- "notes": "• Διόρθωση: ο έλεγχος false fix δουλεύει πλέον με την πραγματική σειρά δεδομένων του δέκτη\n• Αποτύπωση laser: πλακίδιο στην Αποτύπωση (με δέκτη που έχει laser), αυτόματη αποθήκευση όπως η LandStar (σταθερή κουκκίδα 2 s / ±2 cm)\n• Τα σημεία laser κρατούν λύση, δορυφόρους, ηλικία διορθώσεων\n\n• Fix: false fix check now works with the receiver's real data order\n• Laser survey tile and auto store (as in LandStar)"
+ "version": "2.19.13",
+ "versionCode": 115,
+ "apk": "apk/GNSSFieldwork-2.19.13.apk",
+ "size": 16691619,
+ "sha256": "010bd462c1c3053f4aeb45efe5f52b894a318a079f7d47e95a85b7ee15b0befb",
+ "notes": "• Δείκτης κινδύνου λάθος FIX σε κάθε μέτρηση (ακρίβεια, χρόνος από το FIX, εναλλαγές, δορυφόροι, σήμα, απόσταση βάσης)\n• Υψηλός κίνδυνος: επαλήθευση με νέα επίλυση RTK και αυτόματη 2η μέτρηση\n• Ζωντανή απόσταση από τη βάση στην αποτύπωση\n• Καταγραφή ελέγχων σε γνωστά σημεία (CSV)\n\n• False FIX risk score on every measurement, with RTK re-solve verification\n• Live base distance on the survey screen\n• Known-point check log (CSV)"
 }
