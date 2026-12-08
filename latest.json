@@ -1,8 +1,8 @@
 {
- "version": "2.20.0",
- "versionCode": 118,
- "apk": "apk/GNSSFieldwork-2.20.0.apk",
- "size": 16745707,
- "sha256": "c54e41be00344fec39a471edd87afbfa231c0920bb95a4bd1492d0c0b63ccf54",
- "notes": "• Εργασίες: νέος διαχειριστής με αναζήτηση, ταξινόμηση κατά ημερομηνία ή όνομα, πλήθος σημείων, μετονομασία/διαγραφή οποιασδήποτε εργασίας\n• Αναζήτηση σε όλες τις μεγάλες λίστες (σημεία χάραξης, γραμμές, κωδικοί, mountpoints, προφίλ…)\n• Η σύνδεση με τον δέκτη μένει ζωντανή με σβηστή οθόνη (μόνιμη ειδοποίηση κατάστασης)\n• Ευανάγνωστα μηνύματα· τα σφάλματα μένουν μέχρι να τα κλείσετε\n• Δόνηση: σημείο αποθηκεύτηκε, χάθηκε/ξαναβρέθηκε το FIX\n• Προαιρετικά μέτρηση με το κάτω πλήκτρο έντασης\n• Επανάληψη (Redo) στο CAD\n• Οπτική αποτύπωση: όνομα και μετονομασία λήψεων\n\n• Jobs: new manager with search, sort by date or name, point counts, rename/delete any job\n• Search in all long lists (stake points, lines, codes, mountpoints, profiles…)\n• Receiver link stays alive with the screen off (status notification)\n• Readable messages; errors stay until dismissed\n• Vibration: point saved, FIX lost/regained\n• Optional measuring with the volume-down key\n• Redo in CAD\n• Visual survey: capture names and rename"
+ "version": "2.20.1",
+ "versionCode": 119,
+ "apk": "apk/GNSSFieldwork-2.20.1.apk",
+ "size": 16749887,
+ "sha256": "c2322db5f7c438eada8316733701ef38ee2b039a9b534a1f8340fae43da6f0a3",
+ "notes": "• Έλεγχος λάθος FIX: νέες ενδείξεις — αργή ολίσθηση σε στάση, μετακίνηση τη στιγμή που αλλάζουν οι δορυφόροι, FIX έξω από τη λύση FLOAT\n• Ο κίνδυνος λάθος FIX κρίνεται από τη συμπεριφορά της λύσης· η ακρίβεια του δέκτη σημειώνεται ως «ποιότητα»\n• Προαιρετική αυτόματη επαλήθευση (νέα επίλυση) σε ύποπτα σημεία και μετρήσεις ελέγχου\n\n• Wrong-FIX check: new indicators — slow drift while still, shift when satellites change, FIX outside the FLOAT solution\n• Wrong-FIX risk is judged from solution behaviour; receiver accuracy is noted as «quality»\n• Optional automatic verification (re-solve) for suspect points and control measurements"
 }
