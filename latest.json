@@ -1,8 +1,8 @@
 {
- "version": "2.19.14",
- "versionCode": 116,
- "apk": "apk/GNSSFieldwork-2.19.14.apk",
- "size": 16691167,
- "sha256": "a10d60daf3c5fe0b3046b2f549e3a734f1cdff8a50ede3d348d6940e9ae8dac3",
- "notes": "• Κίνδυνος λάθος FIX: αποφασίζει η ακρίβεια του δέκτη σε σχέση με την απόσταση της βάσης — όχι πια προειδοποιήσεις με καλή ακρίβεια\n• Δεν μετράνε ο χρόνος από το FIX και οι εναλλαγές FIX/FLOAT\n\n• False FIX risk: decided by receiver precision vs base distance — no more warnings with good precision"
+ "version": "2.19.15",
+ "versionCode": 117,
+ "apk": "apk/GNSSFieldwork-2.19.15.apk",
+ "size": 16739379,
+ "sha256": "f2d0bae720950879dc0d5ebfd0c6c0b174bfbf4ddd67dd3226115d5400511a1f",
+ "notes": "• Οπτική αποτύπωση με την κάμερα του δέκτη CHC: λήψη περπατώντας, επεξεργασία που διορθώνει τη στάση από τις εικόνες, μέτρηση σημείων με σταυρόνημα και αυτόματη εύρεση στις άλλες εικόνες\n• Βάση και στατική καταγραφή για Alpha GEO και Topcon\n• Νέα εργασία: η αρίθμηση ξεκινά πάλι από το 1\n• Αναφορά: στήλη «Έλεγχος» για επαληθευμένα/ύποπτα σημεία\n\n• Visual survey with the CHC receiver camera: walk-around capture, processing that corrects attitude from the images, point measurement with crosshair and automatic finding in other images\n• Base and static logging for Alpha GEO and Topcon\n• New job: numbering starts again from 1\n• Report: «Check» column for verified/suspect points"
 }
