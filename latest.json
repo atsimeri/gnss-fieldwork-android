@@ -1,9 +1,9 @@
 {
-  "version": "2.21.0",
-  "versionCode": 122,
-  "apk": "apk/GNSSFieldwork-2.21.0.apk",
-  "size": 16768671,
-  "sha256": "4d16afbf9b4030b365cf250fe026e433d9ed5c86d566deb14f2dc5215f3b6039",
-  "notes": "Βαθμονόμηση κάμερας με γνωστά σημεία (Οπτική αποτύπωση → Βαθμονόμηση κάμερας…): διορθώνει στροφή κάμερας και καθυστέρηση, με έλεγχο πριν/μετά και σύσταση.",
-  "notes_en": "Camera calibration with known points (Visual survey → Camera calibration…): corrects camera rotation and latency, with before/after check and recommendation."
+  "version": "2.21.1",
+  "versionCode": 123,
+  "apk": "apk/GNSSFieldwork-2.21.1.apk",
+  "size": 16768907,
+  "sha256": "3769662e8f68e33630b6a709438a2b2110f0e2c29c980dac7ce9bb39b5270305",
+  "notes": "Η «Επαναφορά στην εργοστασιακή» σβήνει τη βαθμονόμηση όλων των καμερών· το κουμπί «Τοίχος» γίνεται πορτοκαλί όταν είναι ανοιχτό.",
+  "notes_en": "«Reset to factory» clears the calibration of all cameras; the «Wall» button turns orange when on."
 }
