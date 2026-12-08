@@ -1,8 +1,8 @@
 {
- "version": "2.20.2",
- "versionCode": 120,
- "apk": "apk/GNSSFieldwork-2.20.2.apk",
- "size": 16753803,
- "sha256": "455740924c25ae3bdf6240be2d209f6d9230f6f9e02686fc6882a066d317bb81",
- "notes": "• Οπτική αποτύπωση: νέος τρόπος «Τοίχος» για ακμές κτηρίων — πατάτε την ίδια κατακόρυφη ακμή σε 2+ εικόνες σε οποιοδήποτε ύψος· μετριέται η θέση (E, N), υψόμετρο από την 1η σήμανση\n\n• Visual survey: new «Wall» mode for building edges — tap the same vertical edge in 2+ images at any height; the position (E, N) is measured, height from the 1st mark"
+ "version": "2.20.3",
+ "versionCode": 121,
+ "apk": "apk/GNSSFieldwork-2.20.3.apk",
+ "size": 16754655,
+ "sha256": "b30afd03ee421def85e0335f4b414ed15d9f34db322490a091e32b64f4eda0db",
+ "notes": "• Διόρθωση: σε Android 15 η μπάρα τίτλου των οθονών (Εργασίες, Κωδικοί, λίστες, ρυθμίσεις δέκτη, κάμερα) κρυβόταν κάτω από τη γραμμή κατάστασης — τώρα εμφανίζεται κανονικά\n• Εργασίες: κουμπί «+ Νέα» για νέα εργασία\n\n• Fix: on Android 15 the title bar of full screens (Jobs, Codes, lists, receiver settings, camera) was hidden under the status bar — now shown normally\n• Jobs: «+ New» button for a new job"
 }
