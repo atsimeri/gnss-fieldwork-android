@@ -1,9 +1,9 @@
 {
-  "version": "2.21.1",
-  "versionCode": 123,
-  "apk": "apk/GNSSFieldwork-2.21.1.apk",
-  "size": 16768907,
-  "sha256": "3769662e8f68e33630b6a709438a2b2110f0e2c29c980dac7ce9bb39b5270305",
-  "notes": "Η «Επαναφορά στην εργοστασιακή» σβήνει τη βαθμονόμηση όλων των καμερών· το κουμπί «Τοίχος» γίνεται πορτοκαλί όταν είναι ανοιχτό.",
-  "notes_en": "«Reset to factory» clears the calibration of all cameras; the «Wall» button turns orange when on."
+  "version": "2.22.0",
+  "versionCode": 124,
+  "apk": "apk/GNSSFieldwork-2.22.0.apk",
+  "size": 16770107,
+  "sha256": "2e1f477b566f5e646cfde02d9c4aa76524b6cadb972a0bcee27ee94b6a08ad8f",
+  "notes": "Νέο όνομα: Topo Tools Field — νέο εικονίδιο στα χρώματα του Topo Tools. Οι εργασίες, η άδεια και οι ρυθμίσεις μένουν ως έχουν.",
+  "notes_en": "New name: Topo Tools Field — new icon in Topo Tools colours. Jobs, licence and settings are unchanged."
 }
