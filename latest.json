@@ -1,8 +1,9 @@
 {
- "version": "2.20.3",
- "versionCode": 121,
- "apk": "apk/GNSSFieldwork-2.20.3.apk",
- "size": 16754655,
- "sha256": "b30afd03ee421def85e0335f4b414ed15d9f34db322490a091e32b64f4eda0db",
- "notes": "• Διόρθωση: σε Android 15 η μπάρα τίτλου των οθονών (Εργασίες, Κωδικοί, λίστες, ρυθμίσεις δέκτη, κάμερα) κρυβόταν κάτω από τη γραμμή κατάστασης — τώρα εμφανίζεται κανονικά\n• Εργασίες: κουμπί «+ Νέα» για νέα εργασία\n\n• Fix: on Android 15 the title bar of full screens (Jobs, Codes, lists, receiver settings, camera) was hidden under the status bar — now shown normally\n• Jobs: «+ New» button for a new job"
+  "version": "2.21.0",
+  "versionCode": 122,
+  "apk": "apk/GNSSFieldwork-2.21.0.apk",
+  "size": 16768671,
+  "sha256": "4d16afbf9b4030b365cf250fe026e433d9ed5c86d566deb14f2dc5215f3b6039",
+  "notes": "Βαθμονόμηση κάμερας με γνωστά σημεία (Οπτική αποτύπωση → Βαθμονόμηση κάμερας…): διορθώνει στροφή κάμερας και καθυστέρηση, με έλεγχο πριν/μετά και σύσταση.",
+  "notes_en": "Camera calibration with known points (Visual survey → Camera calibration…): corrects camera rotation and latency, with before/after check and recommendation."
 }
