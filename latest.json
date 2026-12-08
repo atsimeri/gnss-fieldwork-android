@@ -1,8 +1,8 @@
 {
- "version": "2.20.1",
- "versionCode": 119,
- "apk": "apk/GNSSFieldwork-2.20.1.apk",
- "size": 16749887,
- "sha256": "c2322db5f7c438eada8316733701ef38ee2b039a9b534a1f8340fae43da6f0a3",
- "notes": "• Έλεγχος λάθος FIX: νέες ενδείξεις — αργή ολίσθηση σε στάση, μετακίνηση τη στιγμή που αλλάζουν οι δορυφόροι, FIX έξω από τη λύση FLOAT\n• Ο κίνδυνος λάθος FIX κρίνεται από τη συμπεριφορά της λύσης· η ακρίβεια του δέκτη σημειώνεται ως «ποιότητα»\n• Προαιρετική αυτόματη επαλήθευση (νέα επίλυση) σε ύποπτα σημεία και μετρήσεις ελέγχου\n\n• Wrong-FIX check: new indicators — slow drift while still, shift when satellites change, FIX outside the FLOAT solution\n• Wrong-FIX risk is judged from solution behaviour; receiver accuracy is noted as «quality»\n• Optional automatic verification (re-solve) for suspect points and control measurements"
+ "version": "2.20.2",
+ "versionCode": 120,
+ "apk": "apk/GNSSFieldwork-2.20.2.apk",
+ "size": 16753803,
+ "sha256": "455740924c25ae3bdf6240be2d209f6d9230f6f9e02686fc6882a066d317bb81",
+ "notes": "• Οπτική αποτύπωση: νέος τρόπος «Τοίχος» για ακμές κτηρίων — πατάτε την ίδια κατακόρυφη ακμή σε 2+ εικόνες σε οποιοδήποτε ύψος· μετριέται η θέση (E, N), υψόμετρο από την 1η σήμανση\n\n• Visual survey: new «Wall» mode for building edges — tap the same vertical edge in 2+ images at any height; the position (E, N) is measured, height from the 1st mark"
 }
