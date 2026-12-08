@@ -1,9 +1,9 @@
 {
-  "version": "2.22.1",
-  "versionCode": 125,
-  "apk": "apk/GNSSFieldwork-2.22.1.apk",
-  "size": 16771015,
-  "sha256": "abb0af68ea1d273095c949b4de4a5bd2e56684af7a603d9e4ee5b4823f2f0f9e",
-  "notes": "Χρώματα Topo Tools στις πάνω μπάρες και τις κεφαλίδες· η ένδειξη λύσης (FIX/FLOAT) και τα κουμπιά μένουν ως είχαν.",
-  "notes_en": "Topo Tools colours on the top bars and headers; the solution indicator (FIX/FLOAT) and buttons are unchanged."
+  "version": "2.23.0",
+  "versionCode": 126,
+  "apk": "apk/GNSSFieldwork-2.23.0.apk",
+  "size": 16775267,
+  "sha256": "3f7b3d38753c72e73f2c4495dea159d3a5e43ef08bae189c869482640be828cf",
+  "notes": "Οπτική αποτύπωση: λήψη μόνο με στάσεις (μία εικόνα ανά θέση, ήχος + δόνηση) και ετυμηγορία ποιότητας για κάθε σημείο (Καλό / Αποδεκτό / Προβληματικό, σταθερότητα, αιτίες).",
+  "notes_en": "Visual survey: capture by stops only (one image per position, beep + vibration) and a quality verdict for every point (Good / Acceptable / Problematic, stability, reasons)."
 }
