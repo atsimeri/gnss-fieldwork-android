@@ -1,9 +1,9 @@
 {
-  "version": "2.25.0",
-  "versionCode": 128,
-  "apk": "apk/GNSSFieldwork-2.25.0.apk",
-  "size": 16789871,
-  "sha256": "0236c44d2bdbd9bef814f1a13f0ee8b2c15d156523c05eae7fdc1126d4b9c5ae",
-  "notes": "Επανεπίλυση RTK για όλους τους δέκτες (και αυτόματα στη Διπλή μέτρηση)· Ρυθμίσεις συσκευής δέκτη: φωνή, γλώσσα, WiFi, αυτόματη καταγραφή, διάστημα, επανεκκίνηση (South), φωνή (Hi-Target).",
-  "notes_en": "RTK re-solve for all receivers (also automatic in Double measurement); receiver device settings: voice, language, WiFi, auto logging, interval, restart (South), voice (Hi-Target)."
+  "version": "2.25.1",
+  "versionCode": 129,
+  "apk": "apk/GNSSFieldwork-2.25.1.apk",
+  "size": 16789831,
+  "sha256": "940d8453175cf1f86bed420245b49f3bb78a117d80e3a08fd4f107d4f32019a4",
+  "notes": "Κατάσταση GNSS: οι BeiDou που χρησιμοποιεί ο δέκτης φαίνονται πλέον σωστά «σε χρήση» και σε δέκτες με πλακέτα Trimble (π.χ. South με BD990).",
+  "notes_en": "GNSS status: BeiDou satellites used by the receiver now show correctly as used, also on receivers with a Trimble board (e.g. South with BD990)."
 }
