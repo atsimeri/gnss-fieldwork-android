@@ -1,9 +1,9 @@
 {
-  "version": "2.25.2",
-  "versionCode": 130,
-  "apk": "apk/GNSSFieldwork-2.25.2.apk",
-  "size": 16790227,
-  "sha256": "683c58ee4e05f9034ad00a8fcdd666a8a3a9a45424b451e2f182c2650cd529ff",
-  "notes": "Διόρθωση: η εφαρμογή δεν κλείνει πλέον όταν μένει πάνω από 45 δευτερόλεπτα στην οθόνη άδειας (π.χ. νέα συσκευή χωρίς ενεργή άδεια ή χωρίς δίκτυο).",
-  "notes_en": "Fix: the app no longer closes when it stays on the licence screen for more than 45 seconds (e.g. a new device without an active licence or without internet)."
+  "version": "2.25.3",
+  "versionCode": 131,
+  "apk": "apk/GNSSFieldwork-2.25.3.apk",
+  "size": 16790555,
+  "sha256": "be9446c456f70e1c09b973c29ec990f54712381ef764841a1f118ac4cb484908",
+  "notes": "Topcon: οι διορθώσεις στέλνονται όπως στο MAGNET Field (μικρότερα πακέτα, επαναφορά rover, έλεγχος του δέκτη) — για HiPer XR, GR-3 κ.ά. CHC: καμία ψευδής προειδοποίηση «παλαιό λογισμικό» (π.χ. i89). Bluetooth: δεύτερη προσπάθεια σύνδεσης με τον άλλο τρόπο αν αποτύχει η πρώτη.",
+  "notes_en": "Topcon: corrections are sent as in MAGNET Field (smaller packets, rover reset, receiver check) — for HiPer XR, GR-3 etc. CHC: no false \"old firmware\" warning (e.g. i89). Bluetooth: second connection attempt the other way if the first fails."
 }
