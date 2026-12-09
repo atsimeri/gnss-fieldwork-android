@@ -1,9 +1,9 @@
 {
-  "version": "2.24.0",
-  "versionCode": 127,
-  "apk": "apk/GNSSFieldwork-2.24.0.apk",
-  "size": 16782727,
-  "sha256": "1d91f06c80ee0bf6df56a129679e1ee3300425d8c2df7a4a3c5c53fa2bb8b7e4",
-  "notes": "Ρυθμίσεις δέκτη → Δορυφορικά συστήματα: ενεργοποίηση/απενεργοποίηση GPS, GLONASS, Galileo, BeiDou, QZSS, SBAS στον δέκτη (South, CHC, Topcon/Sokkia, Alpha GEO, Hi-Target, Unicore, ComNav).",
-  "notes_en": "Receiver settings → Satellite systems: enable/disable GPS, GLONASS, Galileo, BeiDou, QZSS, SBAS in the receiver (South, CHC, Topcon/Sokkia, Alpha GEO, Hi-Target, Unicore, ComNav)."
+  "version": "2.25.0",
+  "versionCode": 128,
+  "apk": "apk/GNSSFieldwork-2.25.0.apk",
+  "size": 16789871,
+  "sha256": "0236c44d2bdbd9bef814f1a13f0ee8b2c15d156523c05eae7fdc1126d4b9c5ae",
+  "notes": "Επανεπίλυση RTK για όλους τους δέκτες (και αυτόματα στη Διπλή μέτρηση)· Ρυθμίσεις συσκευής δέκτη: φωνή, γλώσσα, WiFi, αυτόματη καταγραφή, διάστημα, επανεκκίνηση (South), φωνή (Hi-Target).",
+  "notes_en": "RTK re-solve for all receivers (also automatic in Double measurement); receiver device settings: voice, language, WiFi, auto logging, interval, restart (South), voice (Hi-Target)."
 }
