@@ -1,9 +1,9 @@
 {
-  "version": "2.25.1",
-  "versionCode": 129,
-  "apk": "apk/GNSSFieldwork-2.25.1.apk",
-  "size": 16789831,
-  "sha256": "940d8453175cf1f86bed420245b49f3bb78a117d80e3a08fd4f107d4f32019a4",
-  "notes": "Κατάσταση GNSS: οι BeiDou που χρησιμοποιεί ο δέκτης φαίνονται πλέον σωστά «σε χρήση» και σε δέκτες με πλακέτα Trimble (π.χ. South με BD990).",
-  "notes_en": "GNSS status: BeiDou satellites used by the receiver now show correctly as used, also on receivers with a Trimble board (e.g. South with BD990)."
+  "version": "2.25.2",
+  "versionCode": 130,
+  "apk": "apk/GNSSFieldwork-2.25.2.apk",
+  "size": 16790227,
+  "sha256": "683c58ee4e05f9034ad00a8fcdd666a8a3a9a45424b451e2f182c2650cd529ff",
+  "notes": "Διόρθωση: η εφαρμογή δεν κλείνει πλέον όταν μένει πάνω από 45 δευτερόλεπτα στην οθόνη άδειας (π.χ. νέα συσκευή χωρίς ενεργή άδεια ή χωρίς δίκτυο).",
+  "notes_en": "Fix: the app no longer closes when it stays on the licence screen for more than 45 seconds (e.g. a new device without an active licence or without internet)."
 }
