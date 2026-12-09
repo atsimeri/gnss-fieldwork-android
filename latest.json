@@ -1,9 +1,9 @@
 {
-  "version": "2.23.0",
-  "versionCode": 126,
-  "apk": "apk/GNSSFieldwork-2.23.0.apk",
-  "size": 16775267,
-  "sha256": "3f7b3d38753c72e73f2c4495dea159d3a5e43ef08bae189c869482640be828cf",
-  "notes": "Οπτική αποτύπωση: λήψη μόνο με στάσεις (μία εικόνα ανά θέση, ήχος + δόνηση) και ετυμηγορία ποιότητας για κάθε σημείο (Καλό / Αποδεκτό / Προβληματικό, σταθερότητα, αιτίες).",
-  "notes_en": "Visual survey: capture by stops only (one image per position, beep + vibration) and a quality verdict for every point (Good / Acceptable / Problematic, stability, reasons)."
+  "version": "2.24.0",
+  "versionCode": 127,
+  "apk": "apk/GNSSFieldwork-2.24.0.apk",
+  "size": 16782727,
+  "sha256": "1d91f06c80ee0bf6df56a129679e1ee3300425d8c2df7a4a3c5c53fa2bb8b7e4",
+  "notes": "Ρυθμίσεις δέκτη → Δορυφορικά συστήματα: ενεργοποίηση/απενεργοποίηση GPS, GLONASS, Galileo, BeiDou, QZSS, SBAS στον δέκτη (South, CHC, Topcon/Sokkia, Alpha GEO, Hi-Target, Unicore, ComNav).",
+  "notes_en": "Receiver settings → Satellite systems: enable/disable GPS, GLONASS, Galileo, BeiDou, QZSS, SBAS in the receiver (South, CHC, Topcon/Sokkia, Alpha GEO, Hi-Target, Unicore, ComNav)."
 }
