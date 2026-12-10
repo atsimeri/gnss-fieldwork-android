@@ -1,9 +1,9 @@
 {
-  "version": "2.25.3",
-  "versionCode": 131,
-  "apk": "apk/GNSSFieldwork-2.25.3.apk",
-  "size": 16790555,
-  "sha256": "be9446c456f70e1c09b973c29ec990f54712381ef764841a1f118ac4cb484908",
-  "notes": "Topcon: οι διορθώσεις στέλνονται όπως στο MAGNET Field (μικρότερα πακέτα, επαναφορά rover, έλεγχος του δέκτη) — για HiPer XR, GR-3 κ.ά. CHC: καμία ψευδής προειδοποίηση «παλαιό λογισμικό» (π.χ. i89). Bluetooth: δεύτερη προσπάθεια σύνδεσης με τον άλλο τρόπο αν αποτύχει η πρώτη.",
-  "notes_en": "Topcon: corrections are sent as in MAGNET Field (smaller packets, rover reset, receiver check) — for HiPer XR, GR-3 etc. CHC: no false \"old firmware\" warning (e.g. i89). Bluetooth: second connection attempt the other way if the first fails."
+  "version": "2.25.4",
+  "versionCode": 132,
+  "apk": "apk/GNSSFieldwork-2.25.4.apk",
+  "size": 16797883,
+  "sha256": "c82a75fe49f0f64e913e53020cfe8ddc34ca3bfbdd1f862580e204368e8e47de",
+  "notes": "Σύνδεση Bluetooth LE με δέκτες Topcon (HiPer XR). Αποθήκευση της καταγραφής δέκτη σε σημείο της επιλογής σας. Βελτιωμένες εξόδοι NMEA και ανάγνωση μπαταρίας σε Topcon.",
+  "notes_en": "Bluetooth LE connection for Topcon receivers (HiPer XR). Save the receiver log to a location of your choice. Improved NMEA outputs and battery reading on Topcon."
 }
