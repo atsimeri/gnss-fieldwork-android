@@ -1,9 +1,9 @@
 {
-  "version": "2.25.4",
-  "versionCode": 132,
-  "apk": "apk/GNSSFieldwork-2.25.4.apk",
-  "size": 16797883,
-  "sha256": "c82a75fe49f0f64e913e53020cfe8ddc34ca3bfbdd1f862580e204368e8e47de",
-  "notes": "Σύνδεση Bluetooth LE με δέκτες Topcon (HiPer XR). Αποθήκευση της καταγραφής δέκτη σε σημείο της επιλογής σας. Βελτιωμένες εξόδοι NMEA και ανάγνωση μπαταρίας σε Topcon.",
-  "notes_en": "Bluetooth LE connection for Topcon receivers (HiPer XR). Save the receiver log to a location of your choice. Improved NMEA outputs and battery reading on Topcon."
+  "version": "2.25.5",
+  "versionCode": 133,
+  "apk": "apk/GNSSFieldwork-2.25.5.apk",
+  "size": 16799923,
+  "sha256": "6e23f15032cfcef2939751b495018b3d31b79b73cf672136b41765a8b9708d05",
+  "notes": "Διορθώσεις στη σύνδεση Bluetooth LE με δέκτες Topcon (HiPer XR): μορφή επιβεβαιώσεων, επανεκπομπές, αναζήτηση του δέκτη και σύζευξη BLE.",
+  "notes_en": "Fixes for the Bluetooth LE connection with Topcon receivers (HiPer XR): acknowledgement format, retransmissions, receiver discovery and BLE pairing."
 }
