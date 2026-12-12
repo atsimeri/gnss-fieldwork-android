@@ -1,9 +1,9 @@
 {
-  "version": "2.25.5",
-  "versionCode": 133,
-  "apk": "apk/GNSSFieldwork-2.25.5.apk",
-  "size": 16799923,
-  "sha256": "6e23f15032cfcef2939751b495018b3d31b79b73cf672136b41765a8b9708d05",
-  "notes": "Διορθώσεις στη σύνδεση Bluetooth LE με δέκτες Topcon (HiPer XR): μορφή επιβεβαιώσεων, επανεκπομπές, αναζήτηση του δέκτη και σύζευξη BLE.",
-  "notes_en": "Fixes for the Bluetooth LE connection with Topcon receivers (HiPer XR): acknowledgement format, retransmissions, receiver discovery and BLE pairing."
+  "version": "2.25.6",
+  "versionCode": 134,
+  "apk": "apk/GNSSFieldwork-2.25.6.apk",
+  "size": 16801479,
+  "sha256": "e1c61973ec13daab2ff59e25c7c3e63503243d25094043d1cad6bf4fa9167c2d",
+  "notes": "Android 9 και παλαιότερα (π.χ. χειριστήρια Android 8.1): η αλλαγή από Bluetooth σε WiFi του δέκτη γίνεται πλέον αυτόματα μόλις συνδεθείτε στο WiFi από τις ρυθμίσεις. Περιλαμβάνει και τις διορθώσεις BLE για Topcon.",
+  "notes_en": "Android 9 and older (e.g. Android 8.1 controllers): switching from Bluetooth to the receiver's WiFi now happens automatically once you join the WiFi in settings. Also includes the Topcon BLE fixes."
 }
