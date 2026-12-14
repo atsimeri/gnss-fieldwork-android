@@ -1,9 +1,9 @@
 {
-  "version": "2.25.6",
-  "versionCode": 134,
-  "apk": "apk/GNSSFieldwork-2.25.6.apk",
-  "size": 16801479,
-  "sha256": "e1c61973ec13daab2ff59e25c7c3e63503243d25094043d1cad6bf4fa9167c2d",
-  "notes": "Android 9 και παλαιότερα (π.χ. χειριστήρια Android 8.1): η αλλαγή από Bluetooth σε WiFi του δέκτη γίνεται πλέον αυτόματα μόλις συνδεθείτε στο WiFi από τις ρυθμίσεις. Περιλαμβάνει και τις διορθώσεις BLE για Topcon.",
-  "notes_en": "Android 9 and older (e.g. Android 8.1 controllers): switching from Bluetooth to the receiver's WiFi now happens automatically once you join the WiFi in settings. Also includes the Topcon BLE fixes."
+  "version": "2.25.7",
+  "versionCode": 135,
+  "apk": "apk/GNSSFieldwork-2.25.7.apk",
+  "size": 16803743,
+  "sha256": "b893975bb78f599aa82da03727ea0825ebb9dee38a82f67331e163c5504171fd",
+  "notes": "Πολυπύρηνη επεξεργασία: ταχύτερη εισαγωγή DWG/DXF και σχεδίαση μεγάλων σχεδίων σε όλους τους πυρήνες της συσκευής· τα HATCH με μοτίβο δεν φορτώνουν πλέον την οθόνη.",
+  "notes_en": "Multi-core processing: faster DWG/DXF import and drawing of large drawings on all device cores; patterned HATCHes no longer load the screen."
 }
