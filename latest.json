@@ -1,9 +1,9 @@
 {
-  "version": "2.25.8",
-  "versionCode": 136,
-  "apk": "apk/GNSSFieldwork-2.25.8.apk",
-  "size": 16804251,
-  "sha256": "36d7a31b5c330a7d6e5be5633665955fe4478cf39450ab137fadeb0b3529b76c",
-  "notes": "NTRIP: σαφές μήνυμα με κουμπί «Ρυθμίσεις NTRIP» όταν τα στοιχεία σύνδεσης ή το mountpoint είναι λάθος· ο λόγος μένει στη γραμμή κατάστασης· αναγνώριση και παλιών casters NTRIP 1.",
-  "notes_en": "NTRIP: clear message with an «NTRIP settings» button when the login details or the mountpoint are wrong; the reason stays in the status line; older NTRIP 1 casters recognised too."
+  "version": "2.25.9",
+  "versionCode": 137,
+  "apk": "apk/GNSSFieldwork-2.25.9.apk",
+  "size": 16828627,
+  "sha256": "1594fc2fbe9159e7117c3e0851b069139241b23acbb686c865b439fdc7ac5306",
+  "notes": "Εξαγωγή σχεδίου DWG (AutoCAD 2004 — ανοίγει σε όλα τα CAD): σημεία με ετικέτες, γραμμές, 3Δ πολυγραμμές, κείμενα, γεμάτες επιφάνειες και layers.",
+  "notes_en": "DWG drawing export (AutoCAD 2004 — opens in all CAD): points with labels, lines, 3D polylines, texts, solid fills and layers."
 }
