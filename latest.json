@@ -1,9 +1,9 @@
 {
-  "version": "2.25.9",
-  "versionCode": 137,
-  "apk": "apk/GNSSFieldwork-2.25.9.apk",
-  "size": 16828627,
-  "sha256": "1594fc2fbe9159e7117c3e0851b069139241b23acbb686c865b439fdc7ac5306",
-  "notes": "Εξαγωγή σχεδίου DWG (AutoCAD 2004 — ανοίγει σε όλα τα CAD): σημεία με ετικέτες, γραμμές, 3Δ πολυγραμμές, κείμενα, γεμάτες επιφάνειες και layers.",
-  "notes_en": "DWG drawing export (AutoCAD 2004 — opens in all CAD): points with labels, lines, 3D polylines, texts, solid fills and layers."
+  "version": "2.25.10",
+  "versionCode": 138,
+  "apk": "apk/GNSSFieldwork-2.25.10.apk",
+  "size": 16826055,
+  "sha256": "02dce1b79a43d152ee14862b5e588321dd4b9691e6f63f85289938fc09153140",
+  "notes": "Κοινοποίηση εργασίας σε DWG + CSV· Αναφορά εργασίας: άνοιγμα PDF στο κινητό, αποθήκευση PDF/CSV ή κοινοποίηση· το μήνυμα για λάθος στοιχεία NTRIP εμφανίζεται μία φορά.",
+  "notes_en": "Share job as DWG + CSV; job report: open the PDF on the phone, save PDF/CSV or share; the wrong NTRIP details message appears once."
 }
