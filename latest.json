@@ -1,9 +1,9 @@
 {
-  "version": "2.25.10",
-  "versionCode": 138,
-  "apk": "apk/GNSSFieldwork-2.25.10.apk",
-  "size": 16826055,
-  "sha256": "02dce1b79a43d152ee14862b5e588321dd4b9691e6f63f85289938fc09153140",
-  "notes": "Κοινοποίηση εργασίας σε DWG + CSV· Αναφορά εργασίας: άνοιγμα PDF στο κινητό, αποθήκευση PDF/CSV ή κοινοποίηση· το μήνυμα για λάθος στοιχεία NTRIP εμφανίζεται μία φορά.",
-  "notes_en": "Share job as DWG + CSV; job report: open the PDF on the phone, save PDF/CSV or share; the wrong NTRIP details message appears once."
+  "version": "2.25.11",
+  "versionCode": 139,
+  "apk": "apk/GNSSFieldwork-2.25.11.apk",
+  "size": 16826823,
+  "sha256": "506c949687cbfb366965bacb0243299d08c42ddea1e6276277d8a8f896d09b36",
+  "notes": "Διόρθωση εξαγωγής DWG: τα σχέδια ανοίγουν πλέον κανονικά στο AutoCAD χωρίς επισκευή.",
+  "notes_en": "DWG export fix: drawings now open normally in AutoCAD without repair."
 }
