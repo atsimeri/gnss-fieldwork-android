@@ -1,9 +1,9 @@
 {
-  "version": "2.25.11",
-  "versionCode": 139,
-  "apk": "apk/GNSSFieldwork-2.25.11.apk",
-  "size": 16826823,
-  "sha256": "506c949687cbfb366965bacb0243299d08c42ddea1e6276277d8a8f896d09b36",
-  "notes": "Διόρθωση εξαγωγής DWG: τα σχέδια ανοίγουν πλέον κανονικά στο AutoCAD χωρίς επισκευή.",
-  "notes_en": "DWG export fix: drawings now open normally in AutoCAD without repair."
+  "version": "2.25.12",
+  "versionCode": 140,
+  "apk": "apk/GNSSFieldwork-2.25.12.apk",
+  "size": 16835643,
+  "sha256": "0fc059896f2cd53221091184bb69cb57f90338f4b60f19763d795d521fbdfa9b",
+  "notes": "Οπτική αποτύπωση: νέα επιλογή λήψης με βίντεο (πολλά καρέ αυτόματα) ή με στάσεις, με επεξηγηματικό animation. Ταχύτερη αυτόματη σύνδεση με τον δέκτη. Αυτόματη επανασύνδεση στο WiFi του δέκτη (και εφεδρικά μέσω Bluetooth). NTRIP: άμεση επανασύνδεση σε αλλαγή δικτύου και σαφές μήνυμα όταν δεν υπάρχει internet.",
+  "notes_en": "Visual survey: new capture option with video (many frames automatically) or stations, with an explanatory animation. Faster automatic connection to the receiver. Automatic reconnection to the receiver's WiFi (with Bluetooth fallback). NTRIP: immediate reconnection on network change and a clear message when there is no internet."
 }
