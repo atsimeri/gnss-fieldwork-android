@@ -1,9 +1,9 @@
 {
-  "version": "2.25.12",
-  "versionCode": 140,
-  "apk": "apk/GNSSFieldwork-2.25.12.apk",
-  "size": 16835643,
-  "sha256": "0fc059896f2cd53221091184bb69cb57f90338f4b60f19763d795d521fbdfa9b",
-  "notes": "Οπτική αποτύπωση: νέα επιλογή λήψης με βίντεο (πολλά καρέ αυτόματα) ή με στάσεις, με επεξηγηματικό animation. Ταχύτερη αυτόματη σύνδεση με τον δέκτη. Αυτόματη επανασύνδεση στο WiFi του δέκτη (και εφεδρικά μέσω Bluetooth). NTRIP: άμεση επανασύνδεση σε αλλαγή δικτύου και σαφές μήνυμα όταν δεν υπάρχει internet.",
-  "notes_en": "Visual survey: new capture option with video (many frames automatically) or stations, with an explanatory animation. Faster automatic connection to the receiver. Automatic reconnection to the receiver's WiFi (with Bluetooth fallback). NTRIP: immediate reconnection on network change and a clear message when there is no internet."
+  "version": "2.25.13",
+  "versionCode": 141,
+  "apk": "apk/GNSSFieldwork-2.25.13.apk",
+  "size": 16836223,
+  "sha256": "e135cd1b7e51e874bfc991323183b31ce9c1f84fd10ca5dfac0ea04485a6ff00",
+  "notes": "Σύνδεση WiFi με τον δέκτη: σε Android 11 και νεότερα, μετά την πρώτη έγκριση η εφαρμογή συνδέεται αυτόματα στο WiFi του δέκτη χωρίς το παράθυρο «Σύνδεση».",
+  "notes_en": "WiFi connection to the receiver: on Android 11 and later, after the first approval the app connects to the receiver's WiFi automatically, without the «Connect» dialog."
 }
