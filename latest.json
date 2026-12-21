@@ -1,9 +1,9 @@
 {
-  "version": "2.25.13",
-  "versionCode": 141,
-  "apk": "apk/GNSSFieldwork-2.25.13.apk",
-  "size": 16836223,
-  "sha256": "e135cd1b7e51e874bfc991323183b31ce9c1f84fd10ca5dfac0ea04485a6ff00",
-  "notes": "Σύνδεση WiFi με τον δέκτη: σε Android 11 και νεότερα, μετά την πρώτη έγκριση η εφαρμογή συνδέεται αυτόματα στο WiFi του δέκτη χωρίς το παράθυρο «Σύνδεση».",
-  "notes_en": "WiFi connection to the receiver: on Android 11 and later, after the first approval the app connects to the receiver's WiFi automatically, without the «Connect» dialog."
+  "version": "2.25.14",
+  "versionCode": 142,
+  "apk": "apk/GNSSFieldwork-2.25.14.apk",
+  "size": 16836367,
+  "sha256": "5ba2e924efc4b2ecdec92c8792e65617bdb1018537cd7b8b356e1069470314e8",
+  "notes": "Διόρθωση: η οπτική αποτύπωση έκλεινε την εφαρμογή στο άνοιγμα (εκδόσεις 2.25.12–2.25.13). Βελτιωμένο επεξηγηματικό animation του τρόπου λήψης.",
+  "notes_en": "Fix: the visual survey closed the app when opened (versions 2.25.12–2.25.13). Improved explanatory animation of the capture mode."
 }
