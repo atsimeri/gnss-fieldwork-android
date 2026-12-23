@@ -1,9 +1,9 @@
 {
-  "version": "2.25.14",
-  "versionCode": 142,
-  "apk": "apk/GNSSFieldwork-2.25.14.apk",
-  "size": 16836367,
-  "sha256": "5ba2e924efc4b2ecdec92c8792e65617bdb1018537cd7b8b356e1069470314e8",
-  "notes": "Διόρθωση: η οπτική αποτύπωση έκλεινε την εφαρμογή στο άνοιγμα (εκδόσεις 2.25.12–2.25.13). Βελτιωμένο επεξηγηματικό animation του τρόπου λήψης.",
-  "notes_en": "Fix: the visual survey closed the app when opened (versions 2.25.12–2.25.13). Improved explanatory animation of the capture mode."
+  "version": "2.25.15",
+  "versionCode": 143,
+  "apk": "apk/GNSSFieldwork-2.25.15.apk",
+  "size": 16851199,
+  "sha256": "fc1e198de19d95a65a9326caa87c9b3f080e9d5a8481002a98db3f10af0b5a9b",
+  "notes": "Οπτική αποτύπωση: κουμπί ΛΗΨΗ με άμεση λήψη σε κάθε θέση, ένδειξη θέσεων και ανοίγματος, το ΤΕΛΟΣ ανοίγει κατευθείαν τη μέτρηση, καλύτερος εντοπισμός λάθος σήμανσης. Κάμερα δέκτη: αυτόματη επανασύνδεση όταν σταματά η εικόνα. Σύνδεση: γρηγορότερη επανασύνδεση WiFi/Bluetooth μετά από διακοπή και αυτόματη επιστροφή στο WiFi.",
+  "notes_en": "Visual survey: CAPTURE button with immediate capture at each position, position and angle indicator, STOP opens the measurement directly, better detection of a wrong mark. Receiver camera: automatic reconnection when the image stops. Connection: faster WiFi/Bluetooth reconnection after a drop and automatic return to WiFi."
 }
