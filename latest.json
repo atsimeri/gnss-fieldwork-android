@@ -1,9 +1,9 @@
 {
-  "version": "2.25.15",
-  "versionCode": 143,
-  "apk": "apk/GNSSFieldwork-2.25.15.apk",
-  "size": 16851199,
-  "sha256": "fc1e198de19d95a65a9326caa87c9b3f080e9d5a8481002a98db3f10af0b5a9b",
-  "notes": "Οπτική αποτύπωση: κουμπί ΛΗΨΗ με άμεση λήψη σε κάθε θέση, ένδειξη θέσεων και ανοίγματος, το ΤΕΛΟΣ ανοίγει κατευθείαν τη μέτρηση, καλύτερος εντοπισμός λάθος σήμανσης. Κάμερα δέκτη: αυτόματη επανασύνδεση όταν σταματά η εικόνα. Σύνδεση: γρηγορότερη επανασύνδεση WiFi/Bluetooth μετά από διακοπή και αυτόματη επιστροφή στο WiFi.",
-  "notes_en": "Visual survey: CAPTURE button with immediate capture at each position, position and angle indicator, STOP opens the measurement directly, better detection of a wrong mark. Receiver camera: automatic reconnection when the image stops. Connection: faster WiFi/Bluetooth reconnection after a drop and automatic return to WiFi."
+  "version": "2.25.16",
+  "versionCode": 144,
+  "apk": "apk/GNSSFieldwork-2.25.16.apk",
+  "size": 16856763,
+  "sha256": "533323ced135a94d761be026ca6755093ea7a24ac675cf9ee8c9776209418ac2",
+  "notes": "Δυνατότερος ήχος επιβεβαίωσης μέτρησης. Νέα ρύθμιση «Ήχος μέτρησης» (Όργανο → Ρυθμίσεις μέτρησης): δυνατός ήχος, φωνή («Σημείο 125»), ήχος και φωνή ή χωρίς ήχο, με ρύθμιση έντασης και δοκιμή. Άλλος ήχος όταν το σημείο έχει κίνδυνο λάθος FIX.",
+  "notes_en": "Louder measurement confirmation sound. New setting \"Measurement sound\" (Device → Measurement settings): loud sound, voice (\"Point 125\"), sound and voice or no sound, with volume and test. A different sound when the point has a false FIX risk."
 }
